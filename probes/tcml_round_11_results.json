@@ -1,6 +1,6 @@
 {
   "tcml_round": 11,
-  "elapsed_seconds": 0.00018,
+  "elapsed_seconds": 0.00017,
   "wittgenstein_self_audit_catch_7": "Caught polynomial c-factor masquerade: for every odd p, (a+b) divides (a^(p-1)-b^(p-1)) with unit cofactor Psi_{p-1} mod p (v_p(Psi) == 0 on all 4 triples), proving non-tautological abc operators MUST dualize from (a,b)-polynomials to p-adic log-exponent space!",
   "padic_log_hyperplane_resonance_audits": [
     {

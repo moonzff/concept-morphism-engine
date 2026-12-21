@@ -1,7 +1,7 @@
 {
   "tcml_round": 20,
   "milestone": "Five-Sixths Milestone (20 / 24 Rounds Complete \u2014 Paper C2 Manuscript Audited)",
-  "elapsed_seconds": 0.00214,
+  "elapsed_seconds": 0.00196,
   "adc20_summary": {
     "regime_id": "TCML_FiveSixths_Rounds_00_to_19_Full",
     "paradigm_label": "TCML 20-Round Engine (22 Lean 4 Sections, 18 Formal Theorems, Paper C2 Complete)",
@@ -60,12 +60,12 @@
   ],
   "paper_C2_latex_audit": {
     "manuscript": "papers/paper_C2_triadic_concept_morphism.tex",
-    "line_count": 205,
+    "line_count": 206,
     "defined_labels": 14,
     "resolved_references": 2,
     "resolved_citations": 16,
     "bib_entries": 16,
     "brace_and_env_balanced": true
   },
-  "lean4_total_lines": 842
+  "lean4_total_lines": 846
 }

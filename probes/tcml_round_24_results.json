@@ -1,12 +1,12 @@
 {
   "tcml_round": 24,
   "status": "COMPLETED (24 / 24 Rounds \u2014 48-Hour Triadic Concept-Morphism Program Complete)",
-  "elapsed_seconds": 0.00202,
-  "cumulative_24round_pure_probe_cpu_seconds": 0.25028,
+  "elapsed_seconds": 0.00185,
+  "cumulative_24round_pure_probe_cpu_seconds": 0.25434,
   "lean4_final_metrics": {
     "file": "lean4/ConceptSignatures.lean",
     "sections": 26,
-    "lines": 842,
+    "lines": 846,
     "structures": 15,
     "theorems": 44,
     "sorry_count": 0

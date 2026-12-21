@@ -1,6 +1,6 @@
 {
   "tcml_round": 4,
-  "elapsed_seconds": 1e-05,
+  "elapsed_seconds": 0.0,
   "markman_F_eq_Q_2D_support_audit": {
     "ambient_complex_dim": 2,
     "signature_p_q": [

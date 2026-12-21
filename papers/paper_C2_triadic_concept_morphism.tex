@@ -49,7 +49,7 @@
 \begin{document}
 
 \begin{abstract}
-Contemporary artificial intelligence systems for mathematics operate predominantly within a fixed-grammar search paradigm: given frozen types and axioms, tree search or reinforcement learning explores proof tactics and finite instances \cite{Trinh2024AlphaGeometry}. When a mathematical barrier arises from the non-trivial kernel $\ker(F)$ of a forgetful functor $F$, fixed-grammar search incurs unbounded combinatorial cost ($\ADC = 1$), whereas unconstrained natural-language or symbolic vocabulary expansion without kernel type discipline incurs net definitional deficit ($\ADC < 1$). Motivated by Frege's sense/reference distinction (\emph{Sinn}/\emph{Bedeutung}) \cite{Frege1892} and Wittgenstein's rule-following critique \cite{Wittgenstein1953,Wittgenstein1956RFM,Kripke1982}, we introduce a triadic concept-morphism architecture ($\mathcal{L} \leftrightarrow \mathcal{A} \leftrightarrow \mathcal{M}$) coupling diagnostic epistemic operators to zero-\texttt{sorry} Lean~4 type synthesis \cite{deMoura2021Lean4} and sub-second micro-litmus falsification. Every coined mathematical concept is required to satisfy two quantitative gates: (i)~a \emph{two-sided anti-\texttt{quus} boundary lock} pairing a kernel-checked falsification witness of a naive untyped candidate against the re-coordinatized invariant; and (ii)~super-unitary \emph{amortized definitional compression} $\ADC_k > 1$. Across a $20$-round zero-search testbed ($< 0.70$\,s total verification runtime) spanning three frontier case studies---(1)~Rinaldi's open degree-$70$ Fermat fourfold Hodge orbit \cite{Rinaldi2026Deg100} and Markman's split-Weil CM locus \cite{Markman2025CM}; (2)~unconditional global $\Spin_8^+(\F_{23})$ and $\Spin_8^+(\F_{29})$ stem realizations over $\Q$ in the $\ell \equiv 7 \pmod 8$ permutation blind zone \cite{Li2026BianchiDOI}; and (3)~formal hull-absorption and transverse-jet exponent-cancellation audits for $abc$ approaches \cite{Mochizuki2021IUT,ScholzeStix2018,Buium1996,StewartYu2001}---the engine intercepts ten concrete pseudo-proof traps and achieves a strictly monotonic compression trajectory $\ADC = 4.571 \to 7.679 \to 8.583 \to 9.156 \to 9.562 \to 9.944$ ($+4{,}830$ net formal tokens).
+Contemporary artificial intelligence systems for mathematics operate predominantly within a fixed-grammar search paradigm: given frozen types and axioms, tree search or reinforcement learning explores proof tactics and finite instances \cite{Trinh2024AlphaGeometry}. When a mathematical barrier arises from the non-trivial kernel $\ker(F)$ of a forgetful functor $F$, fixed-grammar search incurs unbounded combinatorial cost ($\ADC = 1$), whereas unconstrained natural-language or symbolic vocabulary expansion without kernel type discipline incurs net definitional deficit ($\ADC < 1$). Motivated by Frege's sense/reference distinction (\emph{Sinn}/\emph{Bedeutung}) \cite{Frege1892} and Wittgenstein's rule-following critique \cite{Wittgenstein1953,Wittgenstein1956RFM,Kripke1982}, we introduce a triadic concept-morphism architecture ($\mathcal{L} \leftrightarrow \mathcal{A} \leftrightarrow \mathcal{M}$) coupling diagnostic epistemic operators to zero-\texttt{sorry} Lean~4 type synthesis \cite{deMoura2021Lean4} and sub-second micro-litmus falsification. Every coined mathematical concept is required to satisfy two quantitative gates: (i)~a \emph{two-sided anti-\texttt{quus} boundary lock} pairing a kernel-checked falsification witness of a naive untyped candidate against the re-coordinatized invariant; and (ii)~super-unitary \emph{amortized definitional compression} $\ADC_k > 1$. Across a $24$-round zero-search testbed ($< 0.80$\,s total verification runtime) spanning three frontier case studies---(1)~Rinaldi's open degree-$70$ Fermat fourfold Hodge orbit \cite{Rinaldi2026Deg100} and Markman's split-Weil CM locus \cite{Markman2025CM}; (2)~unconditional global $\Spin_8^+(\F_{23})$ and $\Spin_8^+(\F_{29})$ stem realizations over $\Q$ in the $\ell \equiv 7 \pmod 8$ permutation blind zone \cite{Li2026BianchiDOI}; and (3)~formal hull-absorption and transverse-jet exponent-cancellation audits for $abc$ approaches \cite{Mochizuki2021IUT,ScholzeStix2018,Buium1996,StewartYu2001}---the engine intercepts ten concrete pseudo-proof traps and achieves a strictly monotonic compression trajectory $\ADC = 4.571 \to 7.679 \to 8.583 \to 9.156 \to 9.562 \to 9.944 \to 10.360$ ($+5{,}466$ net formal tokens).
 \end{abstract}
 
 \maketitle
@@ -102,18 +102,18 @@ Under Definition~\ref{def:adc} (formalized as \texttt{EpistemicRegimeComparison}
 \begin{enumerate}
   \item[\textup{(a)}] \emph{Fixed-grammar tactic search} ($D_{\mathrm{def}} = 0$, $L_{\mathcal{C}} = L_0$) satisfies $G_{\mathrm{KW}} = 0$ and $\ADC = 1$, leaving $\mathcal{K}_{\mathrm{blind}}$ invariant.
   \item[\textup{(b)}] \emph{Untyped vocabulary inflation} with $D_{\mathrm{def}} > \sum_j (L_0(T_j) - L_{\mathcal{C}}(T_j))$ satisfies $G_{\mathrm{KW}} < 0$ and $\ADC < 1$ (e.g., $D_{\mathrm{def}} = 1480$, $\sum L_0 = 260$, $\sum L_{\mathcal{C}} = 130 \implies \ADC = 0.161$).
-  \item[\textup{(c)}] \emph{Amortized re-coordinatization} satisfies $\ADC_k > 1$ if and only if $G_{\mathrm{KW}} > 0$. Across the $18$ formal theorems of our $20$-round testbed, $\sum L_0 = 5{,}370$, $D_{\mathrm{def}} = 252$, and $\sum L_{\mathcal{C}} = 288$, yielding $G_{\mathrm{KW}} = +4{,}830$ tokens and $\ADC_{20} = 5370 / 540 \approx 9.944$.
+  \item[\textup{(c)}] \emph{Amortized re-coordinatization} satisfies $\ADC_k > 1$ if and only if $G_{\mathrm{KW}} > 0$. Across the $21$ formal theorems of our $24$-round testbed, $\sum L_0 = 6{,}050$, $D_{\mathrm{def}} = 268$, and $\sum L_{\mathcal{C}} = 316$, yielding $G_{\mathrm{KW}} = +5{,}466$ tokens and $\ADC_{24} = 6050 / 584 \approx 10.360$.
 \end{enumerate}
 \end{proposition}
 
 \begin{table}[htbp]
 \centering
-\caption{Monotonic amortized definitional compression ($\ADC_k$) across $20$ concept-morphism rounds.}\label{tab:adc}
+\caption{Monotonic amortized definitional compression ($\ADC_k$) across $24$ concept-morphism rounds.}\label{tab:adc}
 \begin{tabular}{@{}lcccccl@{}}
 \toprule
 Milestone & Theorems $m$ & $\sum L_0$ & $D_{\mathrm{def}}$ & $\sum L_{\mathcal{C}}$ & Net gain $G_{\mathrm{KW}}$ & $\ADC_k$ \\
 \midrule
-Fixed-Grammar Search (Regime I) & $18$ & $5{,}370$ & $0$ & $5{,}370$ & $0$ & $1.000\times$ \\
+Fixed-Grammar Search (Regime I) & $21$ & $6{,}050$ & $0$ & $6{,}050$ & $0$ & $1.000\times$ \\
 Vocabulary Inflation (Regime II) & $1$ & $260$ & $1{,}480$ & $130$ & $-1{,}350$ & $0.161\times$ \\
 \midrule
 Round 00 (4-Tool Workbench) & $2$ & $320$ & $42$ & $28$ & $+250$ & $4.571\times$ \\
@@ -122,6 +122,7 @@ Round 08 (Meta-Synthesis I: Additive Barrier) & $9$ & $2{,}540$ & $148$ & $148$ 
 Round 12 (Midpoint: Dual-Space Bilinear Law) & $12$ & $3{,}516$ & $182$ & $202$ & $+3{,}132$ & $9.156\times$ \\
 Round 16 (Meta-Synthesis III: Conservation) & $15$ & $4{,}590$ & $224$ & $256$ & $+4{,}110$ & $9.562\times$ \\
 Round 20 (3-Paper Closure \& 10-Catch Ledger) & $18$ & $5{,}370$ & $252$ & $288$ & $+4{,}830$ & $9.944\times$ \\
+Round 24 (Grand Finale: 5-Paper Acyclic DAG) & $21$ & $6{,}050$ & $268$ & $316$ & $+5{,}466$ & $10.360\times$ \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -194,7 +195,7 @@ Catch & Round & Falsified \texttt{quus} Illusion vs.\ Re-Coordinatized Concept &
 
 \section*{Data Availability and Generative AI Disclosure}
 
-\noindent\textbf{Code and Formal Verification.} The standalone Python~3.9+ master verification suite (\texttt{verify\_all.py}, using zero external dependencies and executing all $21$ suites in $< 0.75$\,s) and the zero-\texttt{sorry} Lean~4 formalization (\texttt{lean4/ConceptSignatures.lean}, containing $14$ dependent structures and $40$ kernel-checked theorems) are openly archived with this manuscript.
+\noindent\textbf{Code and Formal Verification.} The standalone Python~3.9+ master verification suite (\texttt{verify\_all.py}, using zero external dependencies and executing all $25$ suites in $< 0.80$\,s) and the zero-\texttt{sorry} Lean~4 formalization (\texttt{lean4/ConceptSignatures.lean}, containing $15$ dependent structures and $44$ kernel-checked theorems) are openly archived with this manuscript.
 
 \medskip
 \noindent\textbf{Generative AI Statement.} Large language model agents (Google DeepMind Antigravity / Gemini, 2026) were utilized as an interactive testbed for executing the triadic concept-morphism loop, drafting Python~3.9 micro-litmus probes, and encoding Lean~4 record definitions. All mathematical definitions, theorem statements, proofs, negative falsification audits, and primary-source bibliographic citations were deterministically verified via \texttt{verify\_all.py} and \texttt{lean4/ConceptSignatures.lean}, with sole authorship and full scientific responsibility assumed by the human author.

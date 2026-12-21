@@ -1,21 +1,21 @@
 {
   "tcml_round": 12,
   "milestone": "24-Round Midpoint Synthesis (12 / 24 Rounds Complete)",
-  "elapsed_seconds": 0.00045,
-  "cumulative_cpu_seconds_across_rounds_00_to_11": 0.08716,
+  "elapsed_seconds": 0.00043,
+  "cumulative_cpu_seconds_across_rounds_00_to_11": 0.08858,
   "per_round_cpu_seconds": {
     "round_00_workbench": 0.069,
     "round_01": 0.0004,
-    "round_02": 0.0008,
-    "round_03": 3e-05,
-    "round_04": 1e-05,
-    "round_05": 0.00104,
+    "round_02": 0.0011,
+    "round_03": 4e-05,
+    "round_04": 0.0,
+    "round_05": 0.00111,
     "round_06": 0.00014,
     "round_07": 0.0001,
-    "round_08": 0.00031,
-    "round_09": 0.00064,
-    "round_10": 0.01451,
-    "round_11": 0.00018
+    "round_08": 0.00041,
+    "round_09": 0.0006,
+    "round_10": 0.01551,
+    "round_11": 0.00017
   },
   "kolmogorov_wittgenstein_ADC12_certificate": {
     "regime_id": "TCML_Midpoint_Rounds_00_to_11_Full",
