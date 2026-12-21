@@ -1,0 +1,37 @@
+{
+  "title": "Concept-Morphism Engine: Triadic Concept-Morphism Functors, Two-Sided Anti-quus Verification, Degree-70 Fermat Split-Weil Reductions, and Chiral Double-Asai Spin_8^+ Stem Realizations",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Li, Moonz",
+      "affiliation": "Department of Mathematics, Independent Researcher, China",
+      "orcid": "0009-0000-6174-6349"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "automated reasoning",
+    "Lean 4 formalization",
+    "definitional compression",
+    "rational Hodge conjecture",
+    "Fermat fourfolds",
+    "abelian varieties of Weil type",
+    "inverse Galois problem",
+    "spin groups",
+    "Bianchi torsion cohomology",
+    "arithmetic jets"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25321789",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25321694",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "description": "<p>Zero-dependency Python 3.9+ verification suite (<code>verify_all.py</code>, executing 24+ deterministic verification suites in under 1 second), zero-<code>sorry</code> Lean 4 formalization (<code>lean4/ConceptSignatures.lean</code>), and three companion AMS-LaTeX manuscripts:</p><ol><li><strong>Paper C2:</strong> <em>Thinking Over Computing: Triadic Concept-Morphism Functors, Two-Sided Anti-quus Verification, and Definitional Compression in Automated Mathematical Discovery</em>;</li><li><strong>Paper D1:</strong> <em>Split-Weil Four-Curve Reduction, Mod-2 Stickelberger Torsion, and Klein-Plucker First-Order Unobstructedness for the Open Degree-70 Fermat Fourfold Hodge Orbit</em>;</li><li><strong>Paper D2:</strong> <em>Chiral Double-Asai Omega_8^+(F_l) Pairings, Hasse-Brauer-Noether Reciprocity, and Unconditional Non-Split Spin_8^+(F_l) Stem Realizations over Q</em>.</li></ol><p><strong>Generative AI and Formal Verification Disclosure:</strong> Large language model agents (Google DeepMind Antigravity / Gemini, 2026) were utilized during research execution for testing counterexamples, drafting deterministic Python 3.9 verification probes, and encoding Lean 4 dependent structures. All mathematical definitions, theorem statements, proofs, negative falsification audits, and primary-source bibliographic citations were deterministically verified via <code>verify_all.py</code> and <code>lean4/ConceptSignatures.lean</code>, with sole authorship and full scientific responsibility assumed by the human author.</p>"
+}

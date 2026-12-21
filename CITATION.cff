@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, Lean 4 formalization, or accompanying manuscripts, please cite it as below."
+authors:
+  - family-names: "Li"
+    given-names: "Moonz"
+    affiliation: "Department of Mathematics, Independent Researcher, China"
+    orcid: "https://orcid.org/0009-0000-6174-6349"
+title: "Concept-Morphism Engine: Triadic Concept-Morphism Functors, Two-Sided Anti-quus Verification, Degree-70 Fermat Split-Weil Reductions, and Chiral Double-Asai Spin_8^+ Stem Realizations"
+version: 1.0.0
+date-released: 2026-12-20
+url: "https://github.com/moonzff/concept-morphism-engine"
+license: MIT

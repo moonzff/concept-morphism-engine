@@ -1,0 +1,18 @@
+{
+  "tcml_round": 22,
+  "elapsed_seconds": 0.00183,
+  "blind_zone_transposition_counts": {
+    "m_23": 12,
+    "m_29": 14
+  },
+  "paper_D2_latex_audit": {
+    "manuscript": "papers/paper_D2_chiral_asai_spin8_galois.tex",
+    "line_count": 181,
+    "defined_labels": 12,
+    "resolved_references": 10,
+    "resolved_citations": 12,
+    "bib_entries": 12,
+    "brace_and_env_balanced": true
+  },
+  "lean4_total_lines": 842
+}

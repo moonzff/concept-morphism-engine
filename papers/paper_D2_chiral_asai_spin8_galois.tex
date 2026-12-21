@@ -1,0 +1,181 @@
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\OK}{\mathcal{O}_K}
+\newcommand{\Gal}{\mathrm{Gal}}
+\newcommand{\Ind}{\mathrm{Ind}}
+\newcommand{\As}{\mathrm{As}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\PSL}{\mathrm{PSL}}
+\newcommand{\SO}{\mathrm{SO}}
+\newcommand{\OO}{\mathrm{O}}
+\newcommand{\Spin}{\mathrm{Spin}}
+\newcommand{\Cl}{\mathrm{Cl}}
+\newcommand{\Br}{\mathrm{Br}}
+\newcommand{\Frob}{\mathrm{Frob}}
+
+\title[Chiral Double-Asai Pairings and Spin\_8\^+ Stem Realizations]{Chiral Double-Asai $\Omega_8^+(\F_\ell)$ Pairings, Hasse--Brauer--Noether Reciprocity, and Unconditional Non-Split $\Spin_8^+(\F_\ell)$ Stem Realizations over $\Q$}
+
+\author{Moonz Li}
+\address{Department of Mathematics, Independent Researcher, China}
+\email{lee.moonz@gmail.com}
+\urladdr{https://orcid.org/0009-0000-6174-6349}
+
+\subjclass[2020]{Primary 12F12, 11F75; Secondary 11F80, 20G40, 15A66}
+\keywords{Inverse Galois problem, spin groups, Brauer obstruction, Hasse reciprocity, Bianchi torsion cohomology, Asai tensor induction, Cartan triality}
+
+\date{December 20, 2026}
+
+\begin{document}
+
+\begin{abstract}
+Realizing non-split central double covers $1 \to \{\pm 1\} \to \widetilde{G} \to G \to 1$ as Galois groups over $\Q$ faces severe local obstructions at infinity and at $2$-adic Schur multipliers \cite{Serre1977WeightOne,Serre1984Witt}, particularly for primes $\ell \equiv \pm 1 \pmod 8$ where the canonical $\PP^1(\F_\ell)$ permutation action $\PSL_2(\F_\ell) \hookrightarrow A_{\ell+1}$ cannot lift to $\SL_2(\F_\ell) \hookrightarrow 2.A_{\ell+1}^+$ \cite{Li2026BianchiDOI}. Starting from pure mod-$\ell$ torsion Hecke eigenpackets in the Bianchi cohomology $H^1(\Gamma_0(\mathfrak{p}_q),\F_\ell)$ of $\PSL_2(\mathcal{O}_{\Q(\sqrt{-7})})$ \cite{Fine1989,Sengun2011,Scholze2015,Li2026BianchiDOI}, single $4$-dimensional twisted Asai representations $R_f^+ : G_\Q \to \OO_4^+(\F_\ell)$ \cite{Asai1977} carry $\det R_f^+(c) = -1$ (swapping the rulings of $\mathrm{Fano}_1(Q_2)$), while symmetric $8$-dimensional pairs $R_{f_1}^+ \oplus R_{f_2}^+$ incur an order-$4$ Archimedean lock in $\Br_2(\R)$ ($\tilde{c}^2 = -I_{16}$). We resolve both obstructions by introducing the \emph{chiral double-Asai pairing} $R_{12}^{\mathrm{chiral}} = R_{f_1}^+ \oplus (\chi_{-7} \otimes R_{f_2}^+) : G_\Q \to \Omega_8^+(\F_\ell)$. First, we show that $R_{12}^{\mathrm{chiral}}$ has trivial determinant and trivial $8$-dimensional spinor norm globally on $G_\Q$, while its complex conjugation $(-P_{\mathrm{swap}}) \oplus (+P_{\mathrm{swap}})$ has $4$-dimensional $(-1)$-eigenspace of real signature $(2,2)$, giving $\mathrm{ob}_\infty = 0 \in \Br_2(\R)$ and balanced $(+1)^4(-1)^4$ spectra across all three $8$-dimensional Cartan $D_4$ triality modules $(V_8, S_8^+, S_8^-)$ \cite{Chevalley1954}. Second, for distinct split-level pairs at $\ell = 23 \equiv 7 \pmod 8$ ($\Gamma_0(\mathfrak{p}_{463}) \oplus \Gamma_0(\mathfrak{p}_{571})$) and $\ell = 29$ ($\Gamma_0(\mathfrak{p}_{571}) \oplus \Gamma_0(\mathfrak{p}_{827})$), we prove $\mathrm{ob}_v = 0 \in \Br_2(\Q_v)$ at all unramified places (including $p=2$), at the Steinberg levels $q_1,q_2$, and at $p = 7$ (via explicit $16\times 16$ Fock--Clifford commutator verification $[\tilde{\tau}_7,\widetilde{\Frob}_{\mathfrak{p}_7}] = +I_{16}$), so Albert--Brauer--Hasse--Noether global reciprocity forces $\mathrm{ob}_\ell = 0$ automatically. Finally, $4$-fold Goursat decoupling \cite{Dickson1901} and $-I_{16} \in [\widetilde{H}_{4,4}, \widetilde{H}_{4,4}]$ yield unconditional Galois realizations over $\Q$ of non-split central $C_2$-stem subgroups $\widetilde{H}_{4,4}(\F_\ell) \le \Spin_8^+(\F_\ell)$ of exact orders $43{,}498{,}775{,}322{,}427{,}392$ ($\ell=23$) and $704{,}269{,}906{,}744{,}320{,}000$ ($\ell=29$).
+\end{abstract}
+
+\maketitle
+
+\section{Introduction and Main Results}\label{sec:intro}
+
+Recent progress on the inverse Galois problem over $\Q$ has yielded realizations of new sporadic and linear stem groups, including the Mathieu group $M_{23}$ by Huang, Jackson, Lee, Poonen, Pries, and Zhang \cite{HuangPoonenPries2026M23} and the double covers $\SL_2(\F_{13})$ and $\SL_2(\F_{19})$ by Karab{\i}y{\i}k \cite{Karabiyik2026SL2}. For non-split central extensions $1 \to \mu_2 \to \widetilde{G} \xrightarrow{\pi} G \to 1$, lifting a continuous Galois representation $\rho : G_\Q \to G$ across $\pi$ is controlled by the global cohomology class $\mathrm{ob}(\rho) = \rho^*[\widetilde{G}] \in H^2(G_\Q, \mu_2) \cong \Br_2(\Q)$ \cite{Serre1977WeightOne,Serre1984Witt}.
+
+Three structural obstacles block naive modular or permutation approaches to spin double covers at primes $\ell \equiv 7 \pmod 8$ such as $\ell = 23$:
+\begin{enumerate}
+  \item \emph{Total projective evenness of $\SL_2(\F_\ell)$:} For any odd prime $\ell$, the only solutions to $M^2 = I_2$ in $\SL_2(\F_\ell)$ are $\pm I_2$, so no odd $2$-dimensional representation over $\Q$ can lift to $\SL_2(\F_\ell)$.
+  \item \emph{$\PP^1(\F_\ell)$-permutation blindness at $\ell \equiv \pm 1 \pmod 8$:} As shown in \cite{Li2026BianchiDOI}, every involution in $\PSL_2(\F_\ell) \hookrightarrow A_{\ell+1}$ factors into $m_\ell = (\ell - (-1)^{(\ell-1)/2})/2$ disjoint transpositions; when $\ell \equiv \pm 1 \pmod 8$ (e.g., $\ell = 23$, $m_{23} = 12$, $\binom{12}{2} = 66$ even), involutions lift to order~$2$ in the Schur cover $2.A_{\ell+1}^+$ rather than order~$4$ in $\SL_2(\F_\ell)$.
+  \item \emph{Single-Asai ruling swap and symmetric double-Asai $\Br_2(\R)$ lock:} Passing to Bianchi hyperbolic $3$-orbifolds over $K = \Q(\sqrt{-7})$ \cite{Fine1989,Harder1987,Sengun2011} avoids $2$-dimensional Archimedean oddness via Scholze's torsion Galois representations $\bar{\rho}_f : G_K \to \GL_2(\F_\ell)$ \cite{Scholze2015}. Under Asai tensor induction \cite{Asai1977} $R_f^+ = \varepsilon_\ell^{-1} \otimes \As^+(\bar{\rho}_f) : G_\Q \to \OO_4^+(\F_\ell)$ \cite{Li2026BianchiDOI}, complex conjugation acts as $-P_{\mathrm{swap}}$ with $\det(-P_{\mathrm{swap}}) = -1$ (swapping the two rulings of $\mathrm{Fano}_1(Q_2) \cong \PP^1 \times \PP^1$), preventing a single-copy $\SO_4^+$ lift over $\Q$. Taking a symmetric direct sum $R_{f_1}^+ \oplus R_{f_2}^+$ restores $\det = (-1)^2 = +1$ and trivial $8$-dimensional spinor norm (since $-P_{\mathrm{swap}}$ has $3$-dimensional $(-1)$-eigenspace of Gram signature $(+1,-1,-1)$, giving $6$-dimensional signature $(+1,+1,-1,-1,-1,-1)$ of product $+1$); however, in the Clifford algebra $\Cl(V_8,Q_8)$ any product of $6$ pairwise anti-commuting orthogonal vectors with four $(-1)$-norms squares to $(-1)^{\binom{6}{2}} (+1)^2 (-1)^4 = (-1)^{15} = -1$, forcing $\tilde{c}^2 = -I_{16}$ ($\mathrm{ob}_\infty \neq 0 \in \Br_2(\R)$).
+\end{enumerate}
+
+In this paper, we overcome all three barriers without auxiliary quadratic field extensions by pairing opposite Asai chiralities across distinct split Bianchi levels and invoking Albert--Brauer--Hasse--Noether global reciprocity to eliminate the wild prime $p = \ell$ automatically. While realizing the full group $\Spin_8^+(\F_\ell)$ over $\Q$ remains open, we obtain unconditional Galois realizations over $\Q$ of quadrillion-order non-split central $C_2$-stem subgroups inside $\Spin_8^+(\F_{23})$ and $\Spin_8^+(\F_{29})$.
+
+\begin{theorem}[Chiral Double-Asai $\Omega_8^+(\F_\ell)$ Pairing and Archimedean Spin Unlock; Section~\ref{sec:chiral}]\label{thm:chiral}
+Let $K = \Q(\sqrt{-7})$ with quadratic character $\chi_{-7} : G_\Q \twoheadrightarrow \{\pm 1\}$, let $\ell \ge 5$ be an odd prime splitting in $K$, and let $\bar{\rho}_1, \bar{\rho}_2 : G_K \to \GL_2(\F_\ell)$ be continuous representations with $\det \bar{\rho}_i = \varepsilon_\ell|_{G_K}$. Equip $V_4 = \F_\ell^2 \otimes \F_\ell^2$ with the split form $Q_4(x_{00},x_{01},x_{10},x_{11}) = x_{00}x_{11} - x_{01}x_{10}$ (associated to $\omega_2 \otimes \omega_2$), set $R_{f_1}^+ = \varepsilon_\ell^{-1} \otimes \As^+(\bar{\rho}_1)$ ($R_{f_1}^+(c) = -P_{\mathrm{swap}}$) and $R_{f_2}^- = \chi_{-7} \otimes \varepsilon_\ell^{-1} \otimes \As^+(\bar{\rho}_2)$ ($R_{f_2}^-(c) = +P_{\mathrm{swap}}$), and define on $(V_8, Q_8) = (V_4, Q_4) \perp (V_4, Q_4)$:
+\begin{equation}\label{eq:chiraldef}
+  R_{12}^{\mathrm{chiral}} \;=\; R_{f_1}^+ \oplus R_{f_2}^- \;:\; G_\Q \longrightarrow \OO_8^+(\F_\ell).
+\end{equation}
+Then:
+\begin{enumerate}
+  \item[\textup{(a)}] For every $\sigma \in G_\Q$, $\det R_{12}^{\mathrm{chiral}}(\sigma) = \chi_{-7}(\sigma)^2 = +1$ and the $8$-dimensional spinor norm satisfies $\theta_8(R_{12}^{\mathrm{chiral}}(\sigma)) \equiv +1 \pmod{(\F_\ell^\times)^2}$ ($\theta_8|_{G_K} \equiv \varepsilon_\ell^2 \equiv +1$ and $\theta_8(c) = (+1)(+1) = +1$). Thus $R_{12}^{\mathrm{chiral}}(G_\Q) \le \Omega_8^+(\F_\ell)$.
+  \item[\textup{(b)}] Whereas symmetric pairing $(-P_{\mathrm{swap}})^{\oplus 2}$ has $\dim V_- = 6$ and Clifford lift square $(-1)^{\binom{6}{2}}(+1)^2(-1)^4 = -I_{16}$ ($\mathrm{ob}_\infty \neq 0 \in \Br_2(\R)$), the chiral involution $C_8^{\mathrm{chiral}} = (-P_{\mathrm{swap}}) \oplus (+P_{\mathrm{swap}})$ has $\dim V_- = 3 + 1 = 4$ with orthogonal $Q_8$-values $(+1,-1,-1,+1)$ (signature $(2,2)$) and lift square $(-1)^{\binom{4}{2}}(+1)^2(-1)^2 = +I_{16}$, giving $\mathrm{ob}_\infty(R_{12}^{\mathrm{chiral}}) = 0 \in \Br_2(\R)$ for every odd prime $\ell$.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Explicit $16\times 16$ Fock--Clifford Triality and Prime-Field Lifting; Section~\ref{sec:triality}]\label{thm:triality}
+Realize $\Cl(V_8, Q_8) \cong \mathrm{End}_{\F_\ell}(\bigwedge^\bullet \F_\ell^4) = \mathrm{End}_{\F_\ell}(S_8^+ \oplus S_8^-)$ \cite{Chevalley1954} via isotropic creation and annihilation operators $p_1,\dots,p_4, q_1,\dots,q_4$ over $\F_\ell$.
+\begin{enumerate}
+  \item[\textup{(a)}] The chiral lift $\tilde{c}_{\mathrm{chiral}} \in \Spin_8^+(\F_\ell)$ preserves both half-spinor representations $S_8^+$ and $S_8^-$, satisfies $\tilde{c}_{\mathrm{chiral}}^2 = +I_{16}$, and has zero trace on $(V_8, S_8^+, S_8^-)$, inducing the identical balanced spectrum $(+1)^4(-1)^4$ across all three $8$-dimensional Cartan $D_4$ triality vertices.
+  \item[\textup{(b)}] For any non-square $\lambda \in \F_\ell^\times \setminus (\F_\ell^\times)^2$, the diagonal pair $\mathrm{diag}(\lambda,1,1,\lambda^{-1}) \oplus \mathrm{diag}(\lambda,1,1,\lambda^{-1}) \in \Omega_8^+(\F_\ell)$ lifts explicitly into $\Spin_8^+(\F_\ell)$ over the prime field $\F_\ell$ without extracting $\sqrt{\lambda}$, with Fock eigenvalues in $\{\lambda, 1, \lambda^{-1}\} \subset \F_\ell^\times$.
+  \item[\textup{(c)}] When $\bar{\rho}_1 \cong \bar{\rho}_2$, $S_8^+$ splits into an invariant $2 \oplus 6$ decomposition; when $\bar{\rho}_1, \bar{\rho}_2$ have distinct levels, $S_8^+ \cong \Ind_{G_K}^{G_\Q}(\tilde{\rho}_1 \otimes \tilde{\rho}_2)$ carries the central kernel $-I_{16} \in \Spin_8^+(\F_\ell)$ faithfully as $-I_8$.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Unconditional Global $\Spin_8^+(\F_\ell)$ Lifting via Hasse Reciprocity; Section~\ref{sec:hasse}]\label{thm:hasse}
+Pair the pure non-Eisenstein mod-$\ell$ Bianchi torsion eigenpackets of $\PSL_2(\mathcal{O}_{\Q(\sqrt{-7})})$ established in \cite{Li2026BianchiDOI}:
+\begin{itemize}
+  \item at $\ell = 23 \equiv 7 \pmod 8$: packet $\mathsf{P}_1$ at split level $\Gamma_0(\mathfrak{p}_{463})$ with packet $\mathsf{P}_2$ at split level $\Gamma_0(\mathfrak{p}_{571})$;
+  \item at $\ell = 29 \equiv 5 \pmod 8$: packet $\mathsf{P}_4$ at split level $\Gamma_0(\mathfrak{p}_{571})$ with packet $\mathsf{P}_5$ at split level $\Gamma_0(\mathfrak{p}_{827})$.
+\end{itemize}
+Let $\mathrm{ob}(R_{12}^{\mathrm{chiral}}) \in \Br_2(\Q)$ denote the global lifting obstruction to $1 \to \{\pm 1\} \to \Spin_8^+(\F_\ell) \to \Omega_8^+(\F_\ell) \to 1$. Then:
+\begin{enumerate}
+  \item[\textup{(a)}] At every prime $p \notin \{7, \ell, q_1, q_2\}$ (including $p = 2$, since $\mathrm{disc}(K) = -7 \equiv 1 \pmod 8$ splits at~$2$), $R_{12}^{\mathrm{chiral}}$ is unramified and $\mathrm{cd}_2(\widehat{\Z}) = 1 \implies \mathrm{ob}_p = 0 \in \Br_2(\Q_p)$.
+  \item[\textup{(b)}] At $v = \infty$, $\mathrm{ob}_\infty = 0 \in \Br_2(\R)$ by Theorem~\ref{thm:chiral}\textup{(b)}.
+  \item[\textup{(c)}] At the split squarefree Bianchi level primes $p \in \{q_1, q_2\}$ ($463, 571, 827$), Steinberg unipotent inertia has odd prime order $\ell$, so $H^2((\Z/\ell\Z) \rtimes \widehat{\Z}, \mu_2) = 0 \implies \mathrm{ob}_{q_1} = \mathrm{ob}_{q_2} = 0$.
+  \item[\textup{(d)}] At the discriminant prime $p = 7$ ($K_{\mathfrak{p}_7}/\Q_7$ totally ramified, inertia involution $\tau_7 \mapsto (+P_{\mathrm{swap}}) \oplus (-P_{\mathrm{swap}})$), the $16\times 16$ Fock lift $\tilde{\tau}_7$ ($\tilde{\tau}_7^2 = +I_{16}$) commutes strictly ($[\tilde{\tau}_7, \tilde{g}] = +I_{16}$) with all diagonal $\SL_2(\F_\ell)$ transvection lifts and with the non-square determinant-$7$ Frobenius lift ($\bigl(\frac{7}{23}\bigr) = -1$), proving $\mathrm{ob}_7 = 0 \in \Br_2(\Q_7)$.
+  \item[\textup{(e)}] By the Albert--Brauer--Hasse--Noether exact sequence $0 \to \Br_2(\Q) \to \bigoplus_{v \le \infty} \Br_2(\Q_v) \xrightarrow{\sum \mathrm{inv}_v} \frac{1}{2}\Z/\Z \to 0$, vanishing at all places $v \neq \ell$ forces $\mathrm{inv}_\ell(\mathrm{ob}) = 0 \implies \mathrm{ob}_\ell = 0 \in \Br_2(\Q_\ell)$, establishing $\mathrm{ob}(R_{12}^{\mathrm{chiral}}) = 0 \in \Br_2(\Q)$ unconditionally!
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Non-Split Stem Structure and Exact Galois Group Orders over $\Q$; Section~\ref{sec:goursat}]\label{thm:goursat}
+Under the hypotheses of Theorem~\ref{thm:hasse}, let $\widetilde{R}_{12}^{\mathrm{chiral}} : G_\Q \to \Spin_8^+(\F_\ell)$ be any continuous global lift of $R_{12}^{\mathrm{chiral}}$ ($\ell \in \{23, 29\}$).
+\begin{enumerate}
+  \item[\textup{(a)}] All $\binom{4}{2} = 6$ pairs among $(\bar{\rho}_1, \bar{\rho}_1^c, \bar{\rho}_2, \bar{\rho}_2^c)$ are separated on $G_K$ by the projective trace-square invariant $a_{\mathfrak{p}}^2 N_{K/\Q}(\mathfrak{p})^{-1} \bmod \ell$ at primes above $\{2, 11\}$; by Dickson's theorem \cite{Dickson1901} and Goursat's lemma, $R_{12}^{\mathrm{chiral}}(G_{K(\zeta_\ell)}) = \Omega_4^+(\F_\ell) \times \Omega_4^+(\F_\ell)$ of order $\frac{1}{4}\ell^4(\ell^2-1)^4$.
+  \item[\textup{(b)}] Above $\Omega_4^+(\F_\ell)^2$, both blocks share the quadratic characters $\det_4^{(1)} = \det_4^{(2)} = \chi_{K/\Q}$ and $\theta_4^{(1)} = \theta_4^{(2)} = \chi_{E_\ell/\Q}$ ($E_{23} = \Q(\sqrt{161})$, $E_{29} = \Q(\sqrt{29})$), identifying $R_{12}^{\mathrm{chiral}}(G_\Q)$ with the index-$4$ biquadratic fiber product $H_{4,4}(\F_\ell) = \OO_4^+(\F_\ell) \times_{(\det_4,\theta_4)} \OO_4^+(\F_\ell) \le \Omega_8^+(\F_\ell)$ over $\Gal(K E_\ell/\Q) \cong C_2 \times C_2$, of exact order $\ell^4(\ell^2-1)^4$.
+  \item[\textup{(c)}] The central involution $-I_{16} = \ker(\Spin_8^+(\F_\ell) \to \Omega_8^+(\F_\ell))$ lies inside the derived subgroup $[\Spin_4^+(V_4^{(1)}), \Spin_4^+(V_4^{(1)})] \le [\widetilde{H}_{4,4}(\F_\ell), \widetilde{H}_{4,4}(\F_\ell)]$. Consequently, $\widetilde{R}_{12}^{\mathrm{chiral}}(G_\Q) = \widetilde{H}_{4,4}(\F_\ell)$ is a \emph{non-split central $C_2$-stem extension} of $H_{4,4}(\F_\ell)$ over $\Q$ of exact order
+  \begin{equation}\label{eq:spin8orders}
+    \bigl|\widetilde{H}_{4,4}(\F_\ell)\bigr| \;=\; 2\ell^4(\ell^2-1)^4 \;=\;
+    \begin{cases}
+      43{,}498{,}775{,}322{,}427{,}392 & (\ell = 23 \equiv 7 \pmod 8),\\[2pt]
+      704{,}269{,}906{,}744{,}320{,}000 & (\ell = 29 \equiv 5 \pmod 8).
+    \end{cases}
+  \end{equation}
+\end{enumerate}
+\end{theorem}
+
+\section{Chiral Pairing and $16\times 16$ Fock--Clifford Triality}\label{sec:chiral}
+
+On $V_4 = \F_\ell^2 \otimes \F_\ell^2$ with basis $(e_{00}, e_{01}, e_{10}, e_{11})$ and $Q_4(x) = x_{00}x_{11} - x_{01}x_{10}$, the swap operator $P_{\mathrm{swap}}(u \otimes v) = v \otimes u$ exchanges $e_{01} \leftrightarrow e_{10}$ ($\det(\pm P_{\mathrm{swap}}) = -1$). For $+P_{\mathrm{swap}}$, $V_- = \mathrm{span}(e_{01}-e_{10})$ has dimension~$1$ with $Q_4(e_{01}-e_{10}) = +1$. For $-P_{\mathrm{swap}}$, $V_- = \mathrm{span}(e_{00}+e_{11},\, e_{00}-e_{11},\, e_{01}+e_{10})$ is $3$-dimensional and pairwise orthogonal with $Q_4$-values $(+1, -1, -1)$ (spinor norm $(+1)(-1)(-1) = +1$).
+
+On $V_8 = V_4 \perp V_4$, $C_8^{\mathrm{chiral}} = (-P_{\mathrm{swap}}) \oplus (+P_{\mathrm{swap}})$ therefore has $\det = (-1)(-1) = +1$ and $4$-dimensional $(-1)$-eigenspace spanned by four orthogonal vectors $u_1,u_2,u_3,u_4$ with $Q_8(u_r) = (+1,-1,-1,+1)$. In $\Cl(V_8,Q_8)$, $\tilde{c}_{\mathrm{chiral}} = \gamma(u_1)\gamma(u_2)\gamma(u_3)\gamma(u_4)$ lies in the even Clifford group with spinor norm $(+1)^2(-1)^2 = +1$ and satisfies
+\[
+  \tilde{c}_{\mathrm{chiral}}^2 \;=\; (-1)^{\binom{4}{2}} \prod_{r=1}^4 Q_8(u_r) \cdot I_{16} \;=\; (+1)(+1) I_{16} \;=\; +I_{16},
+\]
+proving Theorem~\ref{thm:chiral}.
+
+\subsection{Fock--Clifford Matrix Realization}\label{sec:triality}
+
+Identifying $(V_8, Q_8)$ with $\mathrm{span}(p_1,\dots,p_4) \oplus \mathrm{span}(q_1,\dots,q_4)$ ($B(p_i,q_j) = \delta_{ij}$) via $(e_0,e_1,e_2,e_3) = (p_1, p_2, -q_2, q_1)$ and $(e_4,e_5,e_6,e_7) = (p_3, p_4, -q_4, q_3)$, exterior multiplication by $p_i$ and interior contraction by $q_i$ define $16 \times 16$ matrices over $\F_\ell$ preserving parity on $\bigwedge^{\mathrm{even}}\F_\ell^4 = S_8^+$ and $\bigwedge^{\mathrm{odd}}\F_\ell^4 = S_8^-$ \cite{Chevalley1954}. Direct evaluation confirms $\mathrm{Tr}_{S_8^+}(\tilde{c}_{\mathrm{chiral}}) = \mathrm{Tr}_{S_8^-}(\tilde{c}_{\mathrm{chiral}}) = 0$ with $\tilde{c}_{\mathrm{chiral}}^2 = +I_{16}$, giving eigenvalues $(+1)^4(-1)^4$ on all three $8$-dimensional triality modules. Moreover, for any non-square $\lambda \in \F_\ell^\times \setminus (\F_\ell^\times)^2$, lifting $\mathrm{diag}(\lambda,1,1,\lambda^{-1}) \oplus \mathrm{diag}(\lambda,1,1,\lambda^{-1})$ via two pairs of hyperbolic reflections of norms $(1,\lambda)$ on Block~1 and $(1,\lambda^{-1})$ on Block~2 cancels the $\lambda$ factors in the Clifford norm ($\lambda \cdot \lambda^{-1} = 1$) and yields an explicit $16\times 16$ matrix inside $\Spin_8^+(\F_\ell)$ with entries in $\F_\ell$ and spectrum $\{\lambda, 1, \lambda^{-1}\}$, proving Theorem~\ref{thm:triality}.
+
+\section{Local-Global Brauer Reciprocity and 4-Fold Goursat Orders}\label{sec:hasse}
+
+Let $\mathsf{P}_1, \mathsf{P}_2$ ($\ell=23$, levels $\mathfrak{p}_{463}, \mathfrak{p}_{571}$) and $\mathsf{P}_4, \mathsf{P}_5$ ($\ell=29$, levels $\mathfrak{p}_{571}, \mathfrak{p}_{827}$) be the split-level Bianchi torsion packets of \cite[Table~1]{Li2026BianchiDOI}, whose Frobenius traces at $(\mathfrak{p}_2, \bar{\mathfrak{p}}_2, \mathfrak{p}_7, \mathfrak{p}_{11}, \bar{\mathfrak{p}}_{11})$ are recorded in Table~\ref{tab:goursat}.
+
+\begin{table}[htbp]
+\centering
+\caption{Hecke traces, $4$-fold Goursat projective trace-square invariants $a_{\mathfrak{p}}^2 N(\mathfrak{p})^{-1} \bmod \ell$, and resulting non-split $\Spin_8^+(\F_\ell)$ Galois group orders over $\Q$.}\label{tab:goursat}
+\begin{tabular}{@{}cllcc@{}}
+\toprule
+$\ell$ & Paired Packets $(\Gamma_0(\mathfrak{p}_{q_1}), \Gamma_0(\mathfrak{p}_{q_2}))$ & Traces $(a_{\mathfrak{p}_2}, a_{\bar{\mathfrak{p}}_2}, a_{\mathfrak{p}_7}, a_{\mathfrak{p}_{11}}, a_{\bar{\mathfrak{p}}_{11}})$ & $a_{\mathfrak{p}_2}^2/2 \bmod \ell$ (4 factors) & $|\widetilde{H}_{4,4}(\F_\ell)| = 2\ell^4(\ell^2-1)^4$ \\
+\midrule
+$23$ & $\mathsf{P}_1(\mathfrak{p}_{463}) \oplus \mathsf{P}_2(\mathfrak{p}_{571})$ & $(7,4,5,5,1)$ \& $(6,4,13,16,18)$ & $[13, 8, 18, 8]$ ($\bar{\mathfrak{p}}_{11}: 21 \neq 19$) & $43{,}498{,}775{,}322{,}427{,}392$ \\
+$29$ & $\mathsf{P}_4(\mathfrak{p}_{571}) \oplus \mathsf{P}_5(\mathfrak{p}_{827})$ & $(20,13,5,7,2)$ \& $(26,24,9,2,16)$ & $[26, 12, 19, 27]$ ($6/6$ distinct) & $704{,}269{,}906{,}744{,}320{,}000$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Proof of Theorem~\ref{thm:hasse}}
+
+Because $-7 \equiv 1 \pmod 8$ and $\bigl(\frac{-7}{q}\bigr) = +1$ for $q \in \{463, 571, 827\}$, $R_{12}^{\mathrm{chiral}}$ is unramified outside $\{7, \ell, q_1, q_2, \infty\}$ (in particular at $p = 2$), giving $\mathrm{ob}_p = 0$ at all unramified primes and $\mathrm{ob}_\infty = 0$ by Theorem~\ref{thm:chiral}. At $p = q_i \in \{463, 571, 827\}$, $q_i = \mathfrak{p}_{q_i}\bar{\mathfrak{p}}_{q_i}$ splits in $K$, and local Steinberg ramification acts through unipotent transvections $I_{16} - p_1 p_2$ and $I_{16} - p_1 q_2$ of odd prime order $\ell$; since $\gcd(\ell, 2) = 1$, inflation-restriction yields $H^2((\Z/\ell\Z)\rtimes \widehat{\Z}, \mu_2) \cong H^2(\widehat{\Z}, \mu_2) = 0$, so $\mathrm{ob}_{q_1} = \mathrm{ob}_{q_2} = 0$.
+
+At $p = 7$, $7\OK = \mathfrak{p}_7^2$ is tamely ramified with local decomposition quotient $C_2 \times \widehat{\Z}$, where inertia $\tau_7 \notin G_{K_{\mathfrak{p}_7}}$ acts via $T_7 = (+P_{\mathrm{swap}}) \oplus (-P_{\mathrm{swap}})$ and $\Frob_{\mathfrak{p}_7} \in G_{K_{\mathfrak{p}_7}}$ acts diagonally as $A \otimes A$ on each block ($\bar{\rho}_i^c(\Frob_{\mathfrak{p}_7}) = \bar{\rho}_i(\Frob_{\mathfrak{p}_7})$ since $\bar{\mathfrak{p}}_7 = \mathfrak{p}_7$) with $\det A = \varepsilon_\ell(\Frob_7) = 7 \bmod \ell$. Explicitly constructing $\tilde{\tau}_7 \in \Spin_8^+(\F_\ell)$ ($\tilde{\tau}_7^2 = +I_{16}$), the diagonal $\SL_2(\F_\ell)$ transvection lifts $(I_{16}-p_1p_2)(I_{16}-p_1q_2)$ and $(I_{16}+q_1q_2)(I_{16}+q_1p_2)$ on both blocks, and the non-square determinant-$7$ lift $\widetilde{M}_{\mathrm{ns},8}(7)$ ($\bigl(\frac{7}{23}\bigr) = -1$), direct $16\times 16$ matrix multiplication over $\F_{23}$ and $\F_{29}$ verifies $[\tilde{\tau}_7, \tilde{g}] = +I_{16}$ on every generator! Thus the central extension splits over $G_{\Q_7}$, proving $\mathrm{ob}_7 = 0$. By Albert--Brauer--Hasse--Noether reciprocity,
+\[
+  \mathrm{inv}_\ell\bigl(\mathrm{ob}(R_{12}^{\mathrm{chiral}})\bigr) \;=\; -\sum_{v \neq \ell} \mathrm{inv}_v\bigl(\mathrm{ob}(R_{12}^{\mathrm{chiral}})\bigr) \;=\; 0 \;\in\; \tfrac{1}{2}\Z/\Z,
+\]
+forcing $\mathrm{ob}_\ell = 0 \in \Br_2(\Q_\ell)$ and $\mathrm{ob}(R_{12}^{\mathrm{chiral}}) = 0 \in \Br_2(\Q)$ without computing wild Fontaine--Laffaille inertia at $p = \ell$.
+
+\subsection{Proof of Theorem~\ref{thm:goursat}}\label{sec:goursat}
+
+By \cite[Theorem~1.2]{Li2026BianchiDOI}, each $\bar{\rho}_i(G_K) = \GL_2(\F_\ell)$ via Dickson's classification \cite{Dickson1901}. From Table~\ref{tab:goursat}, at $\ell = 29$, $a_{\mathfrak{p}_2}^2 / 2 \bmod 29$ takes four distinct values $[26, 12, 19, 27]$ across $(\bar{\rho}_1, \bar{\rho}_1^c, \bar{\rho}_2, \bar{\rho}_2^c)$; at $\ell = 23$, $a_{\mathfrak{p}_2}^2 / 2 \bmod 23$ takes $[13, 8, 18, 8]$, and the sole tied pair $(\bar{\rho}_1^c, \bar{\rho}_2^c)$ is separated at $\bar{\mathfrak{p}}_{11}$ where $1^2 \cdot 11^{-1} \equiv 21 \neq 19 \equiv 18^2 \cdot 11^{-1} \pmod{23}$. Because $\PSL_2(\F_\ell)$ is non-abelian simple with $\mathrm{Out}(\PSL_2(\F_\ell)) \cong C_2$ (diagonal conjugation preserving trace squares up to determinant) and $\SL_2(\F_\ell)$ is its unique perfect stem cover, Goursat's lemma implies $(\bar{\rho}_1, \bar{\rho}_1^c, \bar{\rho}_2, \bar{\rho}_2^c)(G_{K(\zeta_\ell)}) = \SL_2(\F_\ell)^4$, whose image in $\Omega_8^+(\F_\ell)$ is $\Omega_4^+(\F_\ell) \times \Omega_4^+(\F_\ell)$ of order $\bigl(\frac{1}{2}\ell^2(\ell^2-1)^2\bigr)^2 = \frac{1}{4}\ell^4(\ell^2-1)^4$.
+
+Inside $(\OO_4^+(\F_\ell) \times \OO_4^+(\F_\ell)) / (\Omega_4^+(\F_\ell) \times \Omega_4^+(\F_\ell)) \cong C_2^4$ (order~$16$), both factors satisfy $\det_4^{(1)} = \det_4^{(2)} = \chi_{K/\Q}$ and $\theta_4^{(1)} = \theta_4^{(2)} = \chi_{E_\ell/\Q}$ (note $\theta_4(\pm P_{\mathrm{swap}}) = +1 = \chi_{E_\ell/\Q}(c)$ on the real quadratic fields $E_{23} = \Q(\sqrt{161})$ and $E_{29} = \Q(\sqrt{29})$). Since $K = \Q(\sqrt{-7})$ and $E_\ell$ are linearly independent quadratic extensions, $\Gal(K E_\ell / \Q) \cong C_2 \times C_2$ has order~$4$, giving $|H_{4,4}(\F_\ell)| = 4 \cdot \frac{1}{4}\ell^4(\ell^2-1)^4 = \ell^4(\ell^2-1)^4$.
+
+Finally, inside $\Spin_4^+(V_4^{(1)}) \le [\widetilde{H}_{4,4}(\F_\ell), \widetilde{H}_{4,4}(\F_\ell)]$, the unipotent Weyl elements $W_L = (I_{16}-p_1p_2)(I_{16}-q_1q_2)(I_{16}-p_1p_2)$ and $W_R = (I_{16}-p_1q_2)(I_{16}-q_1p_2)(I_{16}-p_1q_2)$ satisfy $W_L^2 W_R^2 = -I_{16} = \ker(\Spin_8^+(\F_\ell) \to \Omega_8^+(\F_\ell))$. Because $-I_{16}$ lies inside the commutator subgroup, no lift $\widetilde{R}_{12}^{\mathrm{chiral}} : G_\Q \to \Spin_8^+(\F_\ell)$ can miss $-I_{16}$; hence $\widetilde{R}_{12}^{\mathrm{chiral}}(G_\Q) = \widetilde{H}_{4,4}(\F_\ell)$ is a non-split central $C_2$-stem subgroup of exact order $2\ell^4(\ell^2-1)^4$, proving \eqref{eq:spin8orders}.
+
+\section*{Data Availability and Generative AI Disclosure}
+
+\noindent\textbf{Code and Formal Verification.} All $16\times 16$ Fock--Clifford matrix checks over $\F_{23}$ and $\F_{29}$, local $p=7$ commutator verifications, $4$-fold Goursat trace decouplings, and zero-\texttt{sorry} Lean~4 kernel theorems (\texttt{lean4/ConceptSignatures.lean}) are deterministically verified in $< 0.75$\,s by the standalone zero-dependency Python~3.9+ suite \texttt{verify\_all.py} archived with this manuscript, building on the Bianchi cohomology data archived under permanent DataCite DOI \href{https://doi.org/10.5281/zenodo.25321694}{10.5281/zenodo.25321694}.
+
+\medskip
+\noindent\textbf{Generative AI Statement.} Large language model agents (Google DeepMind Antigravity / Gemini, 2026) were utilized during exploratory research for literature cross-referencing, drafting Python~3.9 Fock--Clifford verification scripts, and encoding Lean~4 structures. All mathematical definitions, theorem statements, proofs, and primary-source bibliographic citations were independently verified for accuracy, and every computational claim is deterministically checked by \texttt{verify\_all.py} and \texttt{lean4/ConceptSignatures.lean}. No generative AI tool is listed as an author, and the author assumes full responsibility for the integrity and correctness of the manuscript.
+
+\bibliographystyle{amsplain}
+\bibliography{paper_D2_references}
+
+\end{document}

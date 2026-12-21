@@ -1,0 +1,140 @@
+{
+  "tcml_round": 7,
+  "elapsed_seconds": 0.0001,
+  "scholze_stix_hull_absorption_cases_verified": 18,
+  "theta_gain_retained_after_additive_hull_restoration": 0.0,
+  "davenport_mason_stothers_extremal_polynomial_verified": {
+    "triple": "(t - 1)^4 + 8*t*(t^2 + 1) = (t + 1)^4",
+    "deg_C": 4,
+    "deg_rad_ABC_minus_1": 4,
+    "global_wronskian_degree": 6,
+    "cross_place_jet_curvature": 0
+  },
+  "buium_fermat_wronskian_extremal_abc_audits": [
+    {
+      "name": "Reyssat_1987",
+      "a": 2,
+      "b": 6436341,
+      "c": 6436343,
+      "abc_quality": 1.629912,
+      "odd_prime_buium_wronskian_drops": {
+        "3": {
+          "v_p_abc": 10,
+          "v_p_rad_drop_target": 9,
+          "v_p_Buium_Wronskian": 9,
+          "wieferich_extra_vanishing": 0
+        },
+        "23": {
+          "v_p_abc": 5,
+          "v_p_rad_drop_target": 4,
+          "v_p_Buium_Wronskian": 4,
+          "wieferich_extra_vanishing": 0
+        },
+        "109": {
+          "v_p_abc": 1,
+          "v_p_rad_drop_target": 0,
+          "v_p_Buium_Wronskian": 0,
+          "wieferich_extra_vanishing": 0
+        }
+      }
+    },
+    {
+      "name": "DeWeger_1998",
+      "a": 121,
+      "b": 48234375,
+      "c": 48234496,
+      "abc_quality": 1.625991,
+      "odd_prime_buium_wronskian_drops": {
+        "3": {
+          "v_p_abc": 2,
+          "v_p_rad_drop_target": 1,
+          "v_p_Buium_Wronskian": 1,
+          "wieferich_extra_vanishing": 0
+        },
+        "5": {
+          "v_p_abc": 6,
+          "v_p_rad_drop_target": 5,
+          "v_p_Buium_Wronskian": 5,
+          "wieferich_extra_vanishing": 0
+        },
+        "7": {
+          "v_p_abc": 3,
+          "v_p_rad_drop_target": 2,
+          "v_p_Buium_Wronskian": 2,
+          "wieferich_extra_vanishing": 0
+        },
+        "11": {
+          "v_p_abc": 2,
+          "v_p_rad_drop_target": 1,
+          "v_p_Buium_Wronskian": 1,
+          "wieferich_extra_vanishing": 0
+        },
+        "23": {
+          "v_p_abc": 1,
+          "v_p_rad_drop_target": 0,
+          "v_p_Buium_Wronskian": 0,
+          "wieferich_extra_vanishing": 0
+        }
+      }
+    },
+    {
+      "name": "Nitaj_1993",
+      "a": 1,
+      "b": 4374,
+      "c": 4375,
+      "abc_quality": 1.567887,
+      "odd_prime_buium_wronskian_drops": {
+        "3": {
+          "v_p_abc": 7,
+          "v_p_rad_drop_target": 6,
+          "v_p_Buium_Wronskian": 6,
+          "wieferich_extra_vanishing": 0
+        },
+        "5": {
+          "v_p_abc": 4,
+          "v_p_rad_drop_target": 3,
+          "v_p_Buium_Wronskian": 3,
+          "wieferich_extra_vanishing": 0
+        },
+        "7": {
+          "v_p_abc": 1,
+          "v_p_rad_drop_target": 0,
+          "v_p_Buium_Wronskian": 0,
+          "wieferich_extra_vanishing": 0
+        }
+      }
+    },
+    {
+      "name": "Oesterle_Lehmer",
+      "a": 1,
+      "b": 2400,
+      "c": 2401,
+      "abc_quality": 1.455673,
+      "odd_prime_buium_wronskian_drops": {
+        "3": {
+          "v_p_abc": 1,
+          "v_p_rad_drop_target": 0,
+          "v_p_Buium_Wronskian": 0,
+          "wieferich_extra_vanishing": 0
+        },
+        "5": {
+          "v_p_abc": 2,
+          "v_p_rad_drop_target": 1,
+          "v_p_Buium_Wronskian": 1,
+          "wieferich_extra_vanishing": 0
+        },
+        "7": {
+          "v_p_abc": 4,
+          "v_p_rad_drop_target": 3,
+          "v_p_Buium_Wronskian": 3,
+          "wieferich_extra_vanishing": 0
+        }
+      }
+    }
+  ],
+  "spec_Z_cross_prime_jet_nonflatness_witness": {
+    "q_3_of_2": 1,
+    "q_23_of_2": 182361,
+    "cross_prime_defect_q23_minus_q3": 182360
+  }
+}

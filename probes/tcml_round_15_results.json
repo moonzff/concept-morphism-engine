@@ -1,0 +1,89 @@
+{
+  "tcml_round": 15,
+  "elapsed_seconds": 0.04232,
+  "reyssat_s3_lattice_comparison": {
+    "budget_T": 45.0,
+    "N_simplex": 5224,
+    "N_box": 1232,
+    "asymptotic_s3_gain": 4.5
+  },
+  "simplex_vs_box_and_jet_cancellation_table": [
+    {
+      "torus_dim_s": 2,
+      "finite_lattice_N_simplex": 407,
+      "finite_lattice_N_box": 198,
+      "finite_monomial_gain_ratio": 2.0556,
+      "asymptotic_gain_s_pow_s_over_s_fact": 2.0,
+      "transverse_jet_codim_s_minus_1": 1,
+      "cancelled_net_T_exponent_on_prod_h": 1
+    },
+    {
+      "torus_dim_s": 3,
+      "finite_lattice_N_simplex": 7282,
+      "finite_lattice_N_box": 1584,
+      "finite_monomial_gain_ratio": 4.5972,
+      "asymptotic_gain_s_pow_s_over_s_fact": 4.5,
+      "transverse_jet_codim_s_minus_1": 2,
+      "cancelled_net_T_exponent_on_prod_h": 1
+    },
+    {
+      "torus_dim_s": 4,
+      "finite_lattice_N_simplex": 115020,
+      "finite_lattice_N_box": 11088,
+      "finite_monomial_gain_ratio": 10.3734,
+      "asymptotic_gain_s_pow_s_over_s_fact": 10.6667,
+      "transverse_jet_codim_s_minus_1": 3,
+      "cancelled_net_T_exponent_on_prod_h": 1
+    },
+    {
+      "torus_dim_s": 5,
+      "finite_lattice_N_simplex": 1544766,
+      "finite_lattice_N_box": 66528,
+      "finite_monomial_gain_ratio": 23.2198,
+      "asymptotic_gain_s_pow_s_over_s_fact": 26.0417,
+      "transverse_jet_codim_s_minus_1": 4,
+      "cancelled_net_T_exponent_on_prod_h": 1
+    }
+  ],
+  "s10_unrooted_vs_dtrans0_amgm_comparison": {
+    "s": 10,
+    "log_rad_L1_sum": 25.3312,
+    "baker_dtrans_9_unrooted_product": 6400.5642,
+    "dtrans_0_s_th_root_geom_mean": 2.4023,
+    "am_gm_arith_mean_bound": 2.5331
+  },
+  "frey_szpiro_dtrans0_conductor_audits": [
+    {
+      "triple": "Reyssat_1987",
+      "omega_odd_primes": 3,
+      "frey_ambient_curve_dim": 1,
+      "transverse_jet_codim_d_trans": 0,
+      "odd_semistable_conductor_N_E": 7521,
+      "matches_odd_rad_abc_exactly": true
+    },
+    {
+      "triple": "DeWeger_1998",
+      "omega_odd_primes": 5,
+      "frey_ambient_curve_dim": 1,
+      "transverse_jet_codim_d_trans": 0,
+      "odd_semistable_conductor_N_E": 26565,
+      "matches_odd_rad_abc_exactly": true
+    },
+    {
+      "triple": "Nitaj_1993",
+      "omega_odd_primes": 3,
+      "frey_ambient_curve_dim": 1,
+      "transverse_jet_codim_d_trans": 0,
+      "odd_semistable_conductor_N_E": 105,
+      "matches_odd_rad_abc_exactly": true
+    },
+    {
+      "triple": "Oesterle_Lehmer",
+      "omega_odd_primes": 3,
+      "frey_ambient_curve_dim": 1,
+      "transverse_jet_codim_d_trans": 0,
+      "odd_semistable_conductor_N_E": 105,
+      "matches_odd_rad_abc_exactly": true
+    }
+  ]
+}

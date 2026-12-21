@@ -1,0 +1,16 @@
+{
+  "tcml_round": 23,
+  "elapsed_seconds": 0.0016,
+  "zenodo_metadata_valid": true,
+  "related_dois_linked": [
+    "10.5281/zenodo.25321694",
+    "10.5281/zenodo.25321789"
+  ],
+  "cover_letters_audited": [
+    "papers/cover_letter_paper_C2.md",
+    "papers/cover_letter_paper_D1.md",
+    "papers/cover_letter_paper_D2.md"
+  ],
+  "five_paper_dag_acyclic_verified": true,
+  "lean4_total_lines": 842
+}

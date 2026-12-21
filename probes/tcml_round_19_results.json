@@ -1,0 +1,104 @@
+{
+  "tcml_round": 19,
+  "elapsed_seconds": 0.00096,
+  "antiquus_catches_count": 10,
+  "antiquus_catches": [
+    {
+      "catch_id": 1,
+      "round": 0,
+      "target": "Hodge Conjecture (X_70^4)",
+      "epistemic_operator": "D1 + D5 (Two-Sorted Chow vs Cohomology Guard)",
+      "falsified_quus_trap": "Halving Stickelberger weights mod 2 loses 1 F_2-rank dimension (21 vs 22): B_70 / (S_70 + D_70) ~= Z/2Z",
+      "naive_invariant": 21,
+      "recoordinatized_invariant": 22
+    },
+    {
+      "catch_id": 2,
+      "round": 3,
+      "target": "Hodge Conjecture (X_70^4)",
+      "epistemic_operator": "D5 (U(1)_K Bogomolov Charge Guard)",
+      "falsified_quus_trap": "Single semi-homogeneous bundle carries U(1)_K charge 0 != +-4 => identically zero projection onto Weil classes",
+      "naive_invariant": 0,
+      "recoordinatized_invariant": 4
+    },
+    {
+      "catch_id": 3,
+      "round": 3,
+      "target": "Hodge Conjecture (X_70^4)",
+      "epistemic_operator": "D1 + D3 (Archimedean Lone-Place Separator beta_17)",
+      "falsified_quus_trap": "Uniform negative divisor across [F:Q]=12 real places gives even Mumford index q=12 (positive K_0 sign); 5-token beta_17 isolates t=17 to restore q=1",
+      "naive_invariant": 12,
+      "recoordinatized_invariant": 1
+    },
+    {
+      "catch_id": 4,
+      "round": 4,
+      "target": "Hodge Conjecture (X_70^4)",
+      "epistemic_operator": "D3 + D5 (Galois-Chevalley Pure-Spinor Floor)",
+      "falsified_quus_trap": "Simple (End=C) != Unobstructed (276D H^2(O) survives on Y_0), and 2-secant pure spinors obey p+q >= 2[F:Q] = 24 > 2",
+      "naive_invariant": 2,
+      "recoordinatized_invariant": 24
+    },
+    {
+      "catch_id": 5,
+      "round": 5,
+      "target": "Inverse Galois (Spin_8^+ / F_23)",
+      "epistemic_operator": "D1 + D3 (Chiral 3+1=4 Double-Asai Pairing)",
+      "falsified_quus_trap": "Symmetric 3+3=6 Double-Asai hits Br_2(R) order-4 obstruction (c~^2 = -1), whereas chiral R_1^+ (+) R_2^- achieves 3+1=4 (c~^2 = +1)",
+      "naive_invariant": -1,
+      "recoordinatized_invariant": 1
+    },
+    {
+      "catch_id": 6,
+      "round": 7,
+      "target": "abc & Anti-IUT Type Discipline",
+      "epistemic_operator": "D2 + D5 (Scholze-Stix Hull Absorption Razor)",
+      "falsified_quus_trap": "Multi-theater q^{j^2} scaling loses 100% of gain inside common additive-reconstruction hull (net gain 0 vs positive single-universe p-jet drop)",
+      "naive_invariant": 0,
+      "recoordinatized_invariant": 1
+    },
+    {
+      "catch_id": 7,
+      "round": 11,
+      "target": "abc & Anti-IUT Type Discipline",
+      "epistemic_operator": "D4 + D5 (Cofactor Strip & p-adic Log Dualization)",
+      "falsified_quus_trap": "Polynomial Fermat-Wronskian W_p(a,b) owes its v_p drop to algebraic (a+b)|c (Psi_22 == 11 != 0 mod 23); dualizing to multiplicative exponents yields genuine p-adic log resonance",
+      "naive_invariant": 11,
+      "recoordinatized_invariant": 0
+    },
+    {
+      "catch_id": 8,
+      "round": 15,
+      "target": "abc & Anti-IUT Type Discipline",
+      "epistemic_operator": "D3 + D5 (Transverse-Jet Cancellation Law)",
+      "falsified_quus_trap": "1D Baker extrapolation on s-dimensional lattice faces T^s / T^(s-1) = T^1 cancellation whenever d_trans = s-1 > 0, requiring d_trans = 0 Frey-Szpiro genus-1 collapse",
+      "naive_invariant": 2,
+      "recoordinatized_invariant": 0
+    },
+    {
+      "catch_id": 9,
+      "round": 17,
+      "target": "Hodge Conjecture / Paper D1",
+      "epistemic_operator": "D2 + D5 (Serre Normal-Basis Closed Immersion)",
+      "falsified_quus_trap": "Naive Gal(Q(zeta_7)/Q) x Gal(Q(zeta_5)/Q) averaging collapses correspondence rank 24 -> 1; Serre normal-basis first-coordinate immersion preserves full rank 24/24",
+      "naive_invariant": 1,
+      "recoordinatized_invariant": 24
+    },
+    {
+      "catch_id": 10,
+      "round": 18,
+      "target": "Inverse Galois / Paper D2",
+      "epistemic_operator": "D2 + D5 (Biquadratic Abelianization Fiber Product)",
+      "falsified_quus_trap": "Uncoupled O_4^+ x O_4^+ abelianization has order 16, whereas shared (det_4, theta_4) locks onto Gal(K E_l / Q) ~= C_2 x C_2 (order 4) -> exact Spin_8^+ stem order 2*l^4*(l^2-1)^4",
+      "naive_invariant": 16,
+      "recoordinatized_invariant": 4
+    }
+  ],
+  "verified_bibtex_catalogs": {
+    "paper_D1_count": 11,
+    "paper_D2_count": 12,
+    "paper_C2_count": 16,
+    "total_audited_entries": 39
+  },
+  "lean4_total_lines": 842
+}

@@ -1,0 +1,18 @@
+{
+  "tcml_round": 21,
+  "elapsed_seconds": 0.00215,
+  "beta17_extremal_values": {
+    "sigma_17_value": -0.79871,
+    "runner_up_sigma_51_value": 0.80186
+  },
+  "paper_D1_latex_audit": {
+    "manuscript": "papers/paper_D1_fermat70_split_weil_hodge.tex",
+    "line_count": 198,
+    "defined_labels": 15,
+    "resolved_references": 13,
+    "resolved_citations": 11,
+    "bib_entries": 11,
+    "brace_and_env_balanced": true
+  },
+  "lean4_total_lines": 842
+}

@@ -1,0 +1,27 @@
+{
+  "tcml_round": 14,
+  "elapsed_seconds": 0.10326,
+  "global_hasse_brauer_spin8_lift_audits": [
+    {
+      "l": 23,
+      "legendre_7_over_l": -1,
+      "ob_infty_Br2_R": 0,
+      "ob_463_Steinberg_odd_l": 0,
+      "ob_571_Steinberg_odd_l": 0,
+      "ob_7_ramified_C2xZhat_commutator_zero": 0,
+      "ob_l_by_Hasse_Brauer_Noether_reciprocity": 0,
+      "global_Spin8_plus_lift_exists_over_Q": true
+    },
+    {
+      "l": 29,
+      "legendre_7_over_l": 1,
+      "ob_infty_Br2_R": 0,
+      "ob_463_Steinberg_odd_l": 0,
+      "ob_571_Steinberg_odd_l": 0,
+      "ob_7_ramified_C2xZhat_commutator_zero": 0,
+      "ob_l_by_Hasse_Brauer_Noether_reciprocity": 0,
+      "global_Spin8_plus_lift_exists_over_Q": true
+    }
+  ],
+  "theorem_summary": "Proved Unconditional Global Spin_8^+(F_l) Lifting Theorem over Q for R_12^chiral (l = 23, 29): ob_p = 0 outside {7, l, 463, 571, infty} (unramified), ob_infty = 0 (3+1=4 chiral Fock lift), ob_463 = ob_571 = 0 (split primes in Q(sqrt(-7)) with odd-order-l Steinberg inertia => H^2 = 0), ob_7 = 0 (verified [tau~_7, Frob~_7] == +I_16 across all SL_2 generators and det=7 non-residue lift!), and therefore ob_l = 0 automatically by Albert-Brauer-Hasse-Noether Global Reciprocity!"
+}

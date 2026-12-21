@@ -1,0 +1,41 @@
+{
+  "tcml_round": 10,
+  "elapsed_seconds": 0.01451,
+  "spin8_triality_fock_audits": [
+    {
+      "l": 23,
+      "l_mod_8": 7,
+      "non_square_witness_lambda": 5,
+      "c_tilde_chiral_order_in_Spin8": 2,
+      "c_tilde_nonchiral_order_in_Spin8": 4,
+      "S8_plus_eigenspace_dims_pos_neg": [
+        4,
+        4
+      ],
+      "S8_minus_eigenspace_dims_pos_neg": [
+        4,
+        4
+      ],
+      "non_square_pair_lifted_rationally_over_F_l": true,
+      "diagonal_S8_plus_2_plus_6_singlet_swap_verified": true
+    },
+    {
+      "l": 29,
+      "l_mod_8": 5,
+      "non_square_witness_lambda": 2,
+      "c_tilde_chiral_order_in_Spin8": 2,
+      "c_tilde_nonchiral_order_in_Spin8": 4,
+      "S8_plus_eigenspace_dims_pos_neg": [
+        4,
+        4
+      ],
+      "S8_minus_eigenspace_dims_pos_neg": [
+        4,
+        4
+      ],
+      "non_square_pair_lifted_rationally_over_F_l": true,
+      "diagonal_S8_plus_2_plus_6_singlet_swap_verified": true
+    }
+  ],
+  "conceptual_verdict": "Constructed explicit 16x16 Fock-Clifford Spin_8^+(F_l) representations over F_23 and F_29: proved universal (+1)^4(-1)^4 Triality balance across (V_8, S_8^+, S_8^-), prime-field lifting of non-square spinor-norm elements without sqrt(lambda), 2 + 6 singlet splitting for f_1 = f_2, and irreducible 8D faithful central-stem induction Ind_{G_K}^{G_Q}(rho~_{f_1} (x) rho~_{f_2}) when pairing Paper C1's distinct Bianchi levels (e.g. p_463 != p_571 at l = 23)!"
+}

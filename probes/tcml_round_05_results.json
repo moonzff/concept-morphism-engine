@@ -1,0 +1,36 @@
+{
+  "tcml_round": 5,
+  "elapsed_seconds": 0.00104,
+  "sl2_F7_involutions_count": 2,
+  "projective_evenness_gate_verified": true,
+  "chiral_double_asai_omega8_audits": [
+    {
+      "l": 23,
+      "l_mod_8": 7,
+      "chiral_C8_in_Omega8_plus": true,
+      "chiral_V_minus_q_values": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "chiral_Spin8_lift_order_at_infinity": 2,
+      "nonchiral_Spin8_lift_order_at_infinity": 4,
+      "local_Brauer_obstruction_at_infinity_Br2_R": 0
+    },
+    {
+      "l": 29,
+      "l_mod_8": 5,
+      "chiral_C8_in_Omega8_plus": true,
+      "chiral_V_minus_q_values": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "chiral_Spin8_lift_order_at_infinity": 2,
+      "nonchiral_Spin8_lift_order_at_infinity": 4,
+      "local_Brauer_obstruction_at_infinity_Br2_R": 0
+    }
+  ]
+}

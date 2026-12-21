@@ -1,0 +1,46 @@
+{
+  "tcml_round": 18,
+  "elapsed_seconds": 0.00519,
+  "cross_level_spin8_stem_group_audits": [
+    {
+      "l": 23,
+      "l_mod_8": 7,
+      "paired_levels": [
+        "P1_p463",
+        "P2_p571"
+      ],
+      "goursat_pairs_separated": "6 / 6",
+      "central_neg_I16_in_derived_subgroup_verified": true,
+      "non_split_stem_extension_over_Q": true,
+      "vector_image_H44_order_in_Omega8_plus": 21749387661213696,
+      "spinor_image_H44_tilde_order_in_Spin8_plus": 43498775322427392
+    },
+    {
+      "l": 29,
+      "l_mod_8": 5,
+      "paired_levels": [
+        "P4_p571",
+        "P5_p827"
+      ],
+      "goursat_pairs_separated": "6 / 6",
+      "central_neg_I16_in_derived_subgroup_verified": true,
+      "non_split_stem_extension_over_Q": true,
+      "vector_image_H44_order_in_Omega8_plus": 352134953372160000,
+      "spinor_image_H44_tilde_order_in_Spin8_plus": 704269906744320000
+    }
+  ],
+  "paper_D2_verified_bibtex_entries": [
+    "Dickson1901",
+    "Chevalley1954",
+    "Asai1977",
+    "Serre1977WeightOne",
+    "Serre1984Witt",
+    "Harder1987",
+    "Fine1989",
+    "Sengun2011",
+    "Scholze2015",
+    "HuangPoonenPries2026M23",
+    "Karabiyik2026SL2",
+    "Li2026BianchiDOI"
+  ]
+}

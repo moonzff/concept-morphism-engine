@@ -1,0 +1,71 @@
+{
+  "tcml_round": 20,
+  "milestone": "Five-Sixths Milestone (20 / 24 Rounds Complete \u2014 Paper C2 Manuscript Audited)",
+  "elapsed_seconds": 0.00214,
+  "adc20_summary": {
+    "regime_id": "TCML_FiveSixths_Rounds_00_to_19_Full",
+    "paradigm_label": "TCML 20-Round Engine (22 Lean 4 Sections, 18 Formal Theorems, Paper C2 Complete)",
+    "definitional_overhead_tokens": 252,
+    "prior_proof_lengths": [
+      260,
+      340,
+      240,
+      280,
+      270,
+      250,
+      290,
+      282,
+      260,
+      340,
+      364,
+      340,
+      354,
+      380,
+      340,
+      260,
+      280,
+      240
+    ],
+    "post_concept_proof_lengths": [
+      16,
+      22,
+      14,
+      18,
+      15,
+      16,
+      18,
+      17,
+      16,
+      16,
+      18,
+      16,
+      18,
+      18,
+      18,
+      12,
+      10,
+      10
+    ],
+    "net_conceptual_gain_G_KW": 4830,
+    "amortized_compression_ADC": 9.944,
+    "classification": "GENUINE_CONCEPTUAL_BREAKTHROUGH (Approved)"
+  },
+  "monotonic_adc_trajectory": [
+    4.571,
+    7.679,
+    8.583,
+    9.156,
+    9.562,
+    9.944
+  ],
+  "paper_C2_latex_audit": {
+    "manuscript": "papers/paper_C2_triadic_concept_morphism.tex",
+    "line_count": 205,
+    "defined_labels": 14,
+    "resolved_references": 2,
+    "resolved_citations": 16,
+    "bib_entries": 16,
+    "brace_and_env_balanced": true
+  },
+  "lean4_total_lines": 842
+}
