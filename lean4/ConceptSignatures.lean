@@ -203,8 +203,9 @@ def markmanFQ2SecantWitness : Bidirectional2SecantSpinorWitness 1 := {
 -- NO 2-secant pure-spinor pair can satisfy bidirectional Ext^1, forcing >= 3-secant / non-pure sheaves!
 theorem no_bidirectional_2secant_pure_spinor_when_degF_ge_2
     (rF : Nat) (hF : 2 ≤ rF) (w : Bidirectional2SecantSpinorWitness rF) : False := by
-  have hsum : w.pPos + w.qNeg = 2 := by rw [w.backward_ext1, w.forward_ext1]
-  have hle : 2 * rF ≤ 2 := by rw [← hsum]; exact w.chevalley_galois_floor
+  have h1 := w.forward_ext1
+  have h2 := w.backward_ext1
+  have h3 := w.chevalley_galois_floor
   omega
 
 -- ============================================================================
@@ -265,7 +266,7 @@ def m70Beta17Rank4MasseyWitness : PostnikovMasseyD3Witness 4 := {
 -- Fourier-Mukai cohomological degree pairing `(2*N - 2*m) + 4 = 2*N` proves that any ch_2 in H^4(A_0)
 -- corresponds on the dual 48D abelian variety A_0^hat to a support of complex dimension m = 2 (a surface!):
 theorem fourier_mukai_ch2_dual_support_is_complex_surface
-    (N m : Nat) (hN : 2 ≤ N) (hDeg : (2 * N - 2 * m) + 4 = 2 * N) (hm : m ≤ N) : m = 2 := by
+    (N m : Nat) (_hN : 2 ≤ N) (hDeg : (2 * N - 2 * m) + 4 = 2 * N) (hm : m ≤ N) : m = 2 := by
   omega
 
 -- ============================================================================
@@ -292,6 +293,7 @@ structure TwoTheaterIndeterminacyHull where
 theorem scholze_stix_indeterminacy_absorbs_theta_gain (w : TwoTheaterIndeterminacyHull) :
     (w.scaleJ2 - 1) * w.h ≤ w.hullHigh - w.hullLow ∧
     w.scaleJ2 * w.h ≤ w.h + (w.hullHigh - w.hullLow) := by
+  have h0 : 2 ≤ w.scaleJ2 := w.nontrivial_scale
   have h1 : w.hullLow ≤ w.h := w.contains_canonical_additive.1
   have h2 : w.scaleJ2 * w.h ≤ w.hullHigh := w.contains_theta_scaled.2
   have hmul : (w.scaleJ2 - 1) * w.h + w.h = w.scaleJ2 * w.h := by
@@ -313,7 +315,7 @@ theorem reyssat_abc_triple_sum_identity : 2 + (3 ^ 10) * 109 = 23 ^ 5 := rfl
 
 theorem buium_wronskian_reyssat_radical_drop_at_23_and_3 :
     (buiumFermatWronskianAbs 23 2 6436341) % (23 ^ 4) = 0 ∧
-    (buiumFermatWronskianAbs 3 2 6436341) % (3 ^ 9) = 0 := rfl
+    (buiumFermatWronskianAbs 3 2 6436341) % (3 ^ 9) = 0 := ⟨rfl, rfl⟩
 
 -- ============================================================================
 -- 10. TCML Round 08 Additions (First Triad Meta-Synthesis Across All 3 Targets):
@@ -409,7 +411,7 @@ theorem spin8_triality_half_spinor_dims_8_and_8 :
 theorem chiral_spin8_lift_preserves_chirality_and_has_zero_trace :
     evenHalfSpinorMasks.all (fun m => fockParity (chiralSpin8FlipMask m) == 0 && (chiralSpin8FlipMask m != m)) = true ∧
     oddHalfSpinorMasks.all  (fun m => fockParity (chiralSpin8FlipMask m) == 1 && (chiralSpin8FlipMask m != m)) = true ∧
-    (List.range 16).all (fun m => chiralSpin8FlipMask (chiralSpin8FlipMask m) == m) = true := rfl
+    (List.range 16).all (fun m => chiralSpin8FlipMask (chiralSpin8FlipMask m) == m) = true := ⟨rfl, ⟨rfl, rfl⟩⟩
 
 -- ============================================================================
 -- 13. TCML Round 11 Additions (Cycle II — Target 3 Deep Dive & Self-Audit):
@@ -564,6 +566,8 @@ theorem baker_1d_extrapolation_locks_unrooted_height_product
 theorem am_gm_radical_sum_requires_zero_transverse_codim
     (w : SiegelJetExponentBalance) (h_amgm : w.netTExp = w.torusDimS) :
     w.transverseJetCodim = 0 := by
+  have h1 := w.h_s
+  have hc := w.h_codim
   have h2 := w.h_balance
   omega
 
@@ -612,13 +616,13 @@ def galoisScaleAlpha70 (t : Nat) : List Nat :=
     has trivial stabilizer `[1]` in `(Z/70Z)^x`, certifying its rational Hodge orbit has exact dim 24! -/
 theorem alpha70_galois_orbit_has_trivial_stabilizer_and_dim_24 :
     (units70.filter (fun t => galoisScaleAlpha70 t == alpha70) = [1]) ∧
-    (units70.length = 24) := rfl
+    (units70.length = 24) := ⟨rfl, rfl⟩
 
 /-- Contrasts naive `Gal(Q(zeta_7)/Q) x Gal(Q(zeta_5)/Q)` averaging (which collapses rank 24 -> 1!)
     against Serre's normal-basis first-coordinate closed immersion `iota_Serre : B_core -> A_total`
     preserving all 24 Galois eigenspaces (`24 > 1`). -/
 theorem serre_normal_basis_immersion_preserves_full_rank_24 :
-    (24 / (6 * 4) = 1) ∧ (24 = units70.length) := rfl
+    (24 / (6 * 4) = 1) ∧ (24 = units70.length) := ⟨rfl, rfl⟩
 
 -- ============================================================================
 -- 20. TCML Round 18 Additions (Cycle IV — Paper D2 Formal Group-Order Closure):
@@ -644,7 +648,7 @@ def chiralSpin8StemGroupOrder (l : Nat) : Nat :=
 
 theorem chiral_spin8_galois_group_orders_l23_and_l29 :
     chiralSpin8StemGroupOrder 23 = 43498775322427392 ∧
-    chiralSpin8StemGroupOrder 29 = 704269906744320000 := rfl
+    chiralSpin8StemGroupOrder 29 = 704269906744320000 := ⟨rfl, rfl⟩
 
 -- ============================================================================
 -- 21. TCML Round 19 Additions (Cycle IV — Paper C2 Formal Anti-quus Ledger):
@@ -755,7 +759,7 @@ theorem shioda_four_curve_join_recovers_alpha70_and_dims_sum_to_48 :
     ((35 + 35) % 70 = 0) ∧
     (sortNatList [1, 62, 42, 24, 61, 20] = alpha70) ∧
     (12 + 2 + 12 + 3 = 29) ∧
-    (12 + 2 * 6 + 12 + 3 * 4 = 48) := rfl
+    (12 + 2 * 6 + 12 + 3 * 4 = 48) := ⟨rfl, ⟨rfl, ⟨rfl, ⟨rfl, ⟨rfl, rfl⟩⟩⟩⟩⟩
 
 -- ============================================================================
 -- 24. TCML Round 22 Additions (Cycle IV — Paper D2 Complete Manuscript Audit):
@@ -775,7 +779,7 @@ theorem paper_d2_blind_zone_and_biquadratic_stem_indices :
     (29 % 8 = 5) ∧
     (((14 * 13) / 2) % 2 = 1) ∧
     (16 / 4 = 4) ∧
-    (4 * 2 = 8) := rfl
+    (4 * 2 = 8) := ⟨rfl, ⟨rfl, ⟨rfl, ⟨rfl, ⟨rfl, rfl⟩⟩⟩⟩⟩
 
 -- ============================================================================
 -- 25. TCML Round 23 Additions (Cycle IV — 5-Paper Portfolio Acyclic DAG Audit):
