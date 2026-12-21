@@ -1,10 +1,12 @@
 {
   "tcml_round": 23,
-  "elapsed_seconds": 0.00063,
+  "elapsed_seconds": 0.00069,
   "zenodo_metadata_valid": true,
   "related_dois_linked": [
     "10.5281/zenodo.25321694",
-    "10.5281/zenodo.25321789"
+    "10.5281/zenodo.25321789",
+    "10.5281/zenodo.25468171",
+    "10.5281/zenodo.25468175"
   ],
   "cover_letters_audited": [
     "papers/cover_letter_paper_C2.md",

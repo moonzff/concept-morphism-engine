@@ -1,15 +1,15 @@
 {
   "tcml_round": 8,
   "milestone": "First Complete 3-Target Triad Meta-Synthesis (Rounds 00-08)",
-  "elapsed_seconds": 0.00041,
-  "cumulative_cpu_seconds_across_rounds_00_to_07": 0.07189,
+  "elapsed_seconds": 0.00026,
+  "cumulative_cpu_seconds_across_rounds_00_to_07": 0.0714,
   "per_round_cpu_seconds": {
     "round_00_workbench": 0.069,
-    "round_01": 0.0004,
-    "round_02": 0.0011,
-    "round_03": 4e-05,
+    "round_01": 0.0003,
+    "round_02": 0.0007,
+    "round_03": 3e-05,
     "round_04": 0.0,
-    "round_05": 0.00111,
+    "round_05": 0.00113,
     "round_06": 0.00014,
     "round_07": 0.0001
   },

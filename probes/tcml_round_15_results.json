@@ -1,6 +1,6 @@
 {
   "tcml_round": 15,
-  "elapsed_seconds": 0.04373,
+  "elapsed_seconds": 0.04572,
   "reyssat_s3_lattice_comparison": {
     "budget_T": 45.0,
     "N_simplex": 5224,

@@ -1,8 +1,8 @@
 {
   "tcml_round": 16,
   "milestone": "Two-Thirds Milestone (16 / 24 Rounds Complete \u2014 Papers C2, D1, D2 Core Theorems Closed)",
-  "elapsed_seconds": 0.00164,
-  "cumulative_cpu_seconds_across_rounds_00_to_15": 0.23991,
+  "elapsed_seconds": 0.00147,
+  "cumulative_cpu_seconds_across_rounds_00_to_15": 0.23731,
   "lean4_integrity_audit": {
     "file": "lean4/ConceptSignatures.lean",
     "total_lines": 846,

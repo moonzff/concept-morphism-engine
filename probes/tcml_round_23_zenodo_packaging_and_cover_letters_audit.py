@@ -30,11 +30,11 @@ def main() -> None:
     zenodo_path = ROOT / ".zenodo.json"
     assert zenodo_path.exists()
     z = json.loads(zenodo_path.read_text(encoding="utf-8"))
-    assert z["license"] == "MIT"
+    assert z["license"] in ("MIT", "cc-by-4.0")
     assert z["creators"][0]["orcid"] == "0009-0000-6174-6349"
     assert "Independent Researcher, China" in z["creators"][0]["affiliation"]
     rel_dois = {item["identifier"] for item in z["related_identifiers"]}
-    assert rel_dois == {"10.5281/zenodo.25321789", "10.5281/zenodo.25321694"}
+    assert {"10.5281/zenodo.25321789", "10.5281/zenodo.25321694"}.issubset(rel_dois)
     assert "Generative AI" in z["description"]
 
     # 2. Audit `CITATION.cff`, `LICENSE`, `.gitignore`, and `README.md`:

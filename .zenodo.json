@@ -32,6 +32,16 @@
       "identifier": "10.5281/zenodo.25321694",
       "relation": "references",
       "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25468171",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25468175",
+      "relation": "references",
+      "scheme": "doi"
     }
   ],
   "description": "<p>Manuscript, zero-dependency Python 3.9+ deterministic verification suite (<code>verify_all.py</code>, executing 25 deterministic verification suites in under 0.80 seconds), and zero-<code>sorry</code> Lean 4 kernel formalization (<code>lean4/ConceptSignatures.lean</code>, 15 dependent structures and 44 kernel-checked theorems) introducing a triadic concept-morphism architecture (<code>L &lt;-&gt; A &lt;-&gt; M</code>) coupling diagnostic epistemic operators to zero-<code>sorry</code> Lean 4 type synthesis and sub-second micro-litmus falsification. Across a 24-round zero-search testbed spanning Rinaldi's open degree-70 Fermat fourfold Hodge orbit, unconditional global <code>Spin_8^+(F_23)</code> and <code>Spin_8^+(F_29)</code> stem realizations over Q, and formal hull-absorption / transverse-jet exponent-cancellation audits for <code>abc</code> approaches, the engine intercepts ten concrete pseudo-proof traps and achieves a strictly monotonic amortized definitional compression trajectory <code>ADC = 4.571 -&gt; 7.679 -&gt; 8.583 -&gt; 9.156 -&gt; 9.562 -&gt; 9.944 -&gt; 10.360</code> (+5,466 net formal tokens).</p><p><strong>Generative AI and Formal Verification Disclosure:</strong> Large language model agents (Google DeepMind Antigravity / Gemini, 2026) were utilized as an interactive testbed for executing the triadic concept-morphism loop, drafting Python 3.9 micro-litmus probes, and encoding Lean 4 record definitions. All mathematical definitions, theorem statements, proofs, negative falsification audits, and primary-source bibliographic citations were deterministically verified via <code>verify_all.py</code> and <code>lean4/ConceptSignatures.lean</code>, with sole authorship and full scientific responsibility assumed by the human author.</p>"
